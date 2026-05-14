@@ -1,0 +1,16 @@
+
+node_modules
+
+.next
+
+out
+dist
+
+.env
+
+.env.production
+
+.DS_Store
+
+.vercel
+
